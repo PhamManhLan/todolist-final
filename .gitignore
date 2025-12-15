@@ -1,0 +1,113 @@
+<<<<<<< HEAD
+# === Python / Backend (FastAPI) ===
+backend/venv/
+backend/env/
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.py[cod]
+backend/*.pyo
+backend/*.pyd
+backend/.env
+backend/instance/
+backend/.pytest_cache/
+backend/.coverage
+backend/.coverage.*
+backend/htmlcov/
+backend/.tox/
+backend/.nox/
+backend/.mypy_cache/
+backend/.dmypy.json
+backend/dmypy.json
+
+# === Node.js / Frontend (React - folder appcrud) ===
+appcrud/node_modules/
+appcrud/.pnp
+appcrud/.pnp.js
+appcrud/.yarn/
+appcrud/build/
+appcrud/dist/
+appcrud/.cache/
+appcrud/public/build/
+
+# === Environment variables (toàn bộ repo) ===
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# === Logs và debug files ===
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# === Editor và OS generated files ===
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.swp
+*.swo
+*~
+.sublime-workspace
+.sublime-project
+
+# === IDE / Editor directories ===
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-workspace
+
+# === Cache chung ===
+.cache/
+.pnpm-store/
+.ruff_cache/
+.pyre/
+
+# === Database local (nếu có) ===
+*.sqlite3
+*.sqlite
+*.db
+
+# === Build / Dist chung ===
+build/
+dist/
+out/
+
+# === Git ===
+.git/
+.gitignore.bak
+=======
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+>>>>>>> 89e061394348e8da812d732af502305f672370ce
